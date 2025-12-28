@@ -1,0 +1,175 @@
+body {
+    background: red;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #1f1f1f;
+}
+
+.logo {
+    color: white;
+}
+
+.navbar ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* HERO */
+.hero {
+    width: 100;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    background: #2c2c2c;
+    color: white;
+    min-height: 85vh;
+}
+
+.hero-left h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+.hero-left p {
+    max-width: 450px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.hero-right img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    gap: 50px;
+    padding: 80px 8%;
+    background: white;
+}
+
+.about-img img {
+    width: 320px;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+}
+.about-text p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+.about-text .btn {
+    margin-top: 20px;
+    display: inline-block;
+}
+
+/* SKILLS */
+.skills {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.skill-box {
+    margin-top: 20px;
+}
+
+.skill-box span {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    padding: 8px 15px;
+    margin: 8px;
+    border-radius: 20px;
+}
+
+/* PROJECTS */
+.projects {
+    padding: 60px 8%;
+    background: white;
+}
+
+.project-card {
+    background: #f9f9f9;
+    padding: 20px;
+    margin-top: 15px;
+    border-left: 5px solid #007bff;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+.contact {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero, .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-right img,
+    .about-img img {
+        margin-top: 30px;
+        width: 250px;
+    }
+section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+}
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
